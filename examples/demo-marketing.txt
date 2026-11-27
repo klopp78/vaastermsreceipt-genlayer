@@ -1,0 +1,7 @@
+DEMONSTRATION FIXTURE ONLY - not a real provider or an offer to stake.
+Example VaaS Service Summary, version 1.
+Fee is 5 percent of earned validator rewards.
+Exit requires seven days notice.
+Customer bears slashing losses.
+Provider operates the node and maintains software updates.
+This is a public static input for testing disclosure comparisons, not provider certification.

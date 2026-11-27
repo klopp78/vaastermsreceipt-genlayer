@@ -1,0 +1,7 @@
+DEMONSTRATION FIXTURE ONLY - not a real provider or binding service agreement.
+Example VaaS Service Terms, version 1.
+Fee is 5 percent of earned validator rewards.
+Exit requires seven days notice.
+Customer bears slashing losses.
+Provider operates the node and maintains software updates.
+These disclosures do not guarantee yields, validator seats or protection against losses.
