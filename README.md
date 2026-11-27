@@ -79,5 +79,21 @@ These fixtures demonstrate the primitive, not verification of a real provider.
 Source: `contracts/vaas_terms_receipt.py`. GenVM v0.4 runner is pinned on line 1.
 Use supported GenLayer clients and fee estimates for writes. Confirm chain ID,
 FINALIZED status, execution result and record readback. The constructor has no arguments.
-Deployment address and live evidence: not yet deployed.
+Deployment: [Studionet contract](https://explorer-studio.genlayer.com/address/0x650c24Ed348f301FD607BBD7098D9278C5909626),
+chain 61999. Finalized version readback: `vaas-terms-receipt.v1`.
+Explorer-deployed code matches source commit `d9d1b378fd7070b34893860fb62f6dd189fc1d2f`
+after CRLF/terminal-whitespace normalization.
+
+Verified live demonstration (2026-11-27):
+
+- [Deployment, FINALIZED and SUCCESS](https://explorer-studio.genlayer.com/tx/0x822b006e9a520166be1647644bd88cd42789315da9b741822622cb2bab236774).
+- [Register request, FINALIZED](https://explorer-studio.genlayer.com/tx/0x7069eacad39a267a9489d0376e6ae00c2a9e390ccca26df2af70f7dc395c73f8).
+- [Assess request, FINALIZED and SUCCESS](https://explorer-studio.genlayer.com/tx/0x2af6d8ccda9886c3107a2443f887375a7d955a8a4987c0a42c169e7fc8e1d530).
+- Request: `vtr_2356797a39b24dc18726435ad8e9d147bde8886756781fa8b3b3c0821252ab83`.
+- Receipt: `vrc_ab410331c269cc9daba349480c666b762dfc10e59df3154af271788de05b88d9`.
+- Finalized readback: request `assessed`, linked receipt correct, verdict `consistent`,
+  all four fields `meets`, both complete source snapshots HTTP 200 and pin-verified.
+- Normal full consensus, not leader-only or simulation. Inputs are openly labeled
+  demonstration fixtures, not claims about a real provider or its safety.
+
 See `deployments/status.json` for the explicit current verification state.

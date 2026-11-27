@@ -5,10 +5,38 @@
   "sourceCommit": "d9d1b378fd7070b34893860fb62f6dd189fc1d2f",
   "sourcePath": "contracts/vaas_terms_receipt.py",
   "sourceSha256": "b6fcd2a216c50fca8dec4c3e720ddcab2a50bea6de167567581ba962e653ae64",
-  "deploymentStatus": "not_deployed",
-  "address": null,
-  "chainId": null,
-  "deploymentTransaction": null,
+  "deploymentStatus": "FINALIZED",
+  "address": "0x650c24Ed348f301FD607BBD7098D9278C5909626",
+  "chainId": 61999,
+  "deploymentTransaction": "0x822b006e9a520166be1647644bd88cd42789315da9b741822622cb2bab236774",
+  "executionResult": "SUCCESS / Return",
+  "versionReadback": "vaas-terms-receipt.v1",
+  "deployedSourceMatch": {
+    "verified": true,
+    "method": "Compared Explorer deployment transaction contract_code against GitHub source at sourceCommit using browser DOM",
+    "normalization": "CRLF to LF; terminal whitespace ignored",
+    "deployedCharacters": 11599,
+    "githubCharacters": 11598
+  },
+  "liveWorkflow": {
+    "fixtureNotice": "Demonstration documents only, not a real service provider",
+    "registerTransaction": "0x7069eacad39a267a9489d0376e6ae00c2a9e390ccca26df2af70f7dc395c73f8",
+    "assessTransaction": "0x2af6d8ccda9886c3107a2443f887375a7d955a8a4987c0a42c169e7fc8e1d530",
+    "registerStatus": "FINALIZED",
+    "assessStatus": "FINALIZED",
+    "assessExecution": "SUCCESS / Return",
+    "requestId": "vtr_2356797a39b24dc18726435ad8e9d147bde8886756781fa8b3b3c0821252ab83",
+    "receiptId": "vrc_ab410331c269cc9daba349480c666b762dfc10e59df3154af271788de05b88d9",
+    "requestStateReadback": "assessed",
+    "receiptBindingReadback": true,
+    "readbackState": "Finalized",
+    "verdict": "consistent",
+    "findings": {"fees": "meets", "exit": "meets", "slashing": "meets", "operations": "meets"},
+    "termsSha256": "b7648f6876aa13da477a2003b04a6a443cd591748fac7bd41fff6c588c029fd0",
+    "marketingSha256": "e270bdebfba5569014064d0f355f102a116c675663b263e77ea98240a3318435",
+    "snapshots": "Both HTTP 200, verified pins and complete contents stored in finalized receipt",
+    "consensus": "Normal Full Consensus, five initial validators, three SUCCESS/Agree including leader; two executions cancelled after quorum"
+  },
   "tests": {
     "framework": "official GenLayer Direct Mode, genlayer-test 0.30.0",
     "passed": 40,
@@ -16,14 +44,14 @@
     "publicCIStatus": "success",
     "astLint": "passed, 3 checks",
     "sdkSemanticValidation": "blocked: installed genvm-linter artifact bundle does not contain the pinned v0.4 runner",
-    "liveConsensus": "not_run"
+    "liveConsensus": "finalized registration and assessment, successful receipt and request readback"
   },
   "portal": {
     "category": "Intelligent Contracts",
-    "state": "draft_filled_not_submitted",
-    "evidence": ["https://github.com/klopp78/vaastermsreceipt-genlayer"],
+    "state": "ready_for_user_captcha_not_submitted",
+    "evidence": ["https://github.com/klopp78/vaastermsreceipt-genlayer", "https://explorer-studio.genlayer.com/address/0x650c24Ed348f301FD607BBD7098D9278C5909626"],
     "submissionId": null
   },
   "updatedAt": "2026-11-27",
-  "nextStep": "Import source in existing Chrome galax Studio, then deploy and verify before Portal submission."
+  "nextStep": "User completes Portal reCAPTCHA, then verify and submit once."
 }
