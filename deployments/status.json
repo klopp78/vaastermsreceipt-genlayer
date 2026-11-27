@@ -1,0 +1,29 @@
+{
+  "project": "VaaSTermsReceipt - Consensus Validator Service Disclosures",
+  "version": "vaas-terms-receipt.v1",
+  "repository": "https://github.com/klopp78/vaastermsreceipt-genlayer",
+  "sourceCommit": "d9d1b378fd7070b34893860fb62f6dd189fc1d2f",
+  "sourcePath": "contracts/vaas_terms_receipt.py",
+  "sourceSha256": "b6fcd2a216c50fca8dec4c3e720ddcab2a50bea6de167567581ba962e653ae64",
+  "deploymentStatus": "not_deployed",
+  "address": null,
+  "chainId": null,
+  "deploymentTransaction": null,
+  "tests": {
+    "framework": "official GenLayer Direct Mode, genlayer-test 0.30.0",
+    "passed": 40,
+    "publicCI": "https://github.com/klopp78/vaastermsreceipt-genlayer/actions/runs/46022836183",
+    "publicCIStatus": "success",
+    "astLint": "passed, 3 checks",
+    "sdkSemanticValidation": "blocked: installed genvm-linter artifact bundle does not contain the pinned v0.4 runner",
+    "liveConsensus": "not_run"
+  },
+  "portal": {
+    "category": "Intelligent Contracts",
+    "state": "draft_filled_not_submitted",
+    "evidence": ["https://github.com/klopp78/vaastermsreceipt-genlayer"],
+    "submissionId": null
+  },
+  "updatedAt": "2026-11-27",
+  "nextStep": "Import source in existing Chrome galax Studio, then deploy and verify before Portal submission."
+}

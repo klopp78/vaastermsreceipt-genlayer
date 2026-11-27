@@ -1,0 +1,12 @@
+{
+  "purpose": "Static demonstration fixtures, not a real service provider",
+  "provider_label": "Example VaaS demonstration - no actual provider",
+  "terms_url": "https://raw.githubusercontent.com/klopp78/vaastermsreceipt-genlayer/d9d1b378fd7070b34893860fb62f6dd189fc1d2f/examples/demo-terms.txt",
+  "terms_sha256": "b7648f6876aa13da477a2003b04a6a443cd591748fac7bd41fff6c588c029fd0",
+  "marketing_url": "https://raw.githubusercontent.com/klopp78/vaastermsreceipt-genlayer/d9d1b378fd7070b34893860fb62f6dd189fc1d2f/examples/demo-marketing.txt",
+  "marketing_sha256": "e270bdebfba5569014064d0f355f102a116c675663b263e77ea98240a3318435",
+  "requirements_json": "{\"fees\":\"Fee is 5 percent of earned validator rewards\",\"exit\":\"Seven days notice is required\",\"slashing\":\"Customer bears slashing losses\",\"operations\":\"Provider operates the node and maintains software updates\"}",
+  "parent_id": "",
+  "expires_at": null,
+  "expiry_instructions": "Use a fresh network timestamp plus 86400 seconds; never submit null or a stale timestamp."
+}

@@ -66,9 +66,18 @@ mocked external web/LLM responses. They test real contract methods and validator
 callbacks, not text markers. They do not replace GenVM lint or live multi-validator
 Studio transactions. Live deployment evidence is recorded only after verified.
 
+Public CI: [40 passing Direct Mode tests](https://github.com/klopp78/vaastermsreceipt-genlayer/actions/runs/46022836183)
+on source commit `d9d1b378fd7070b34893860fb62f6dd189fc1d2f`.
+GenVM AST lint passed (3 checks). Full SDK semantic validation is not claimed:
+the installed linter's downloaded artifact bundle lacks the pinned v0.4 runner.
+`examples/demo-inputs.json` provides commit-pinned public demonstration sources
+and raw-byte hashes; replace its null expiry with a fresh network-based value.
+These fixtures demonstrate the primitive, not verification of a real provider.
+
 ## Studio
 
 Source: `contracts/vaas_terms_receipt.py`. GenVM v0.4 runner is pinned on line 1.
 Use supported GenLayer clients and fee estimates for writes. Confirm chain ID,
 FINALIZED status, execution result and record readback. The constructor has no arguments.
 Deployment address and live evidence: not yet deployed.
+See `deployments/status.json` for the explicit current verification state.
